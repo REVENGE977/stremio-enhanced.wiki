@@ -187,7 +187,7 @@ Stremio Enhanced features an update system for both the core client and communit
 
 You can submit your plugin to the community marketplace where users can see and download your work directly from the client. Here is the registry repository where you can submit your work: [strmeio-enhanced-registry](https://github.com/REVENGE977/stremio-enhanced-registry).
 
-One important thing to note is, if you're submitting a plugin, you will need to create a pull request to have the community marketplace present your new version. This is for security reasons so people can't submit safe content then push an update with unsafe content. 
+**One important thing to note**: if you're submitting a plugin, you will need to create a pull request to have the community marketplace present your new version. This is for security reasons so people can't submit safe content then push an update with unsafe content. For themes, one submission is enough.
 
 If your plugin isn't in the community marketplace or if the new version isn't available in the community marketplace, users can still update your plugin directly from the client, however a dialog will show up informing them that the new version of your plugin isn't submitted yet to the community marketplace and advice them to read the source code first before updating. The user can either go back and not update or proceed and update. Here is how the dialog looks:
 ![confirm_update](https://github.com/REVENGE977/stremio-enhanced/blob/main/images/confirm_update.jpeg?raw=true)
