@@ -46,7 +46,7 @@ Here is exactly how your metadata block should look:
 
 To start making a theme, open Stremio Enhanced and press `Ctrl+Shift+I` to open the Developer Tools. You can use the element inspector to find the exact class names of the UI components you want to modify.
 
-![devtools](./images/devtools.jpeg)
+![devtools](https://github.com/REVENGE977/stremio-enhanced/blob/main/images/devtools.jpeg?raw=true)
 
 Once you have your classes, simply write your CSS to override the default styles. Here is a simple example of an AMOLED theme:
 
@@ -135,7 +135,7 @@ To register settings for your plugin, you can use the **registerSettings** metho
 
 result:
 
-![settings_example](./images/settings_example.jpeg)
+![settings_example](https://github.com/REVENGE977/stremio-enhanced/blob/main/images/settings_example.jpeg?raw=true)
 
 You can then get those settings at any time you want or you can also listen to whenever the settings change:
 ```js
@@ -190,4 +190,4 @@ You can submit your plugin to the community marketplace where users can see and 
 One important thing to note is, if you're submitting a plugin, you will need to create a pull request to have the community marketplace present your new version. This is for security reasons so people can't submit safe content then push an update with unsafe content. 
 
 If your plugin isn't in the community marketplace or if the new version isn't available in the community marketplace, users can still update your plugin directly from the client, however a dialog will show up informing them that the new version of your plugin isn't submitted yet to the community marketplace and advice them to read the source code first before updating. The user can either go back and not update or proceed and update. Here is how the dialog looks:
-![confirm_update](./images/confirm_update.jpeg)
+![confirm_update](https://github.com/REVENGE977/stremio-enhanced/blob/main/images/confirm_update.jpeg?raw=true)
