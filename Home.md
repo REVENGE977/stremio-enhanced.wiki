@@ -180,7 +180,7 @@ await StremioEnhancedAPI.showPrompt(
 It will return whatever the user entered. If the user clicks cancel, it will return null.
 
 ### Logging
-You can use the same logger Stremio Enhanced uses (winston) to log in the console instead of using console.log(). It gives information on what plugin is doing the logging as well as the type (info, warn, error). Here is an example:
+You can use the same logger Stremio Enhanced uses (winston) to log in the console instead of using console.log(). It gives information on what plugin is doing the logging as well as the type (**info**, **warn**, **error**). Here is an example:
 ```js
 StremioEnhancedAPI.logger.info("slash pressed, focusing searchbar.");
 ```
